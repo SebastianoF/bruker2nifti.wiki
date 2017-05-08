@@ -1,1 +1,2 @@
-Testing framework progress. Wiki documentation and code documentation.
+* Testing framework progress. 
+* Wiki documentation and code documentation.
