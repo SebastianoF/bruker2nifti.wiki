@@ -10,14 +10,14 @@ Now you have a copy of the repository that is more than a copy! It contains all 
 
 The next step is to run the code with python: unix system have a "native" python already installed, that can be invoked typing `python`. The obvious choice is to add to the native version (can be under /System/Library/Frameworks/Python.framework) all the libraries required. Since the native python is used as well by the operative system, we suggest to avoid touching it; updating the version or installing incompatible libraries can cause unwanted problems (of the series 'ops, why my mouse is not working anymore?'). 
 
-Installing a virtual environment where a different python lives independently from the native one is what we suggest:
+Creating a virtual environment where a different python lives independently from the native one, and use this interpreter to run your code is what we suggest:
 + Update the package manager pip with `pip install -U pip`. Under the remote hypothesis that pip is not installed yet, please install it following the instructions at the link https://pip.pypa.io/en/stable/installing/
-+ Install Virtualenv with `pip install virtualenv` the python library that enable you to create virtual environment for python http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/
++ Install Virtualenv with `pip install virtualenv`: this is the python library that enable you to create virtual environment for python http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/
 + In the project folder type `virtualenv virtualenv_for_bruker2nifti`. This command will create a virtual environment called virtualenv_for_bruker2nifti http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/
 + Activate the virtual environment with `source virtualenv_for_bruker2nifti/bin/activate`. 
 
 If you get there, and everything worked, all of the commands related to python will access the python in the virtual environment called virtualenv_for_bruker2nifti. To deactivate the virtual environment and go back to the default prompt simply type `deactivate`. To reactivate, type again `source virtualenv_for_bruker2nifti/bin/activate`.
-To play around type `python` to invoke python, type `2+2` and read 4, finally type `quit()` to go back to the prompt with the virtual environment still active.
+To play around type `python` to invoke python, type `2+2` and read `4`, finally type `quit()` to go back to the prompt with the virtual environment still active.
 
 What is still missing are the libraries that the repository bruker2nifti requires. You will be glad to read that you do not need to download and install them individually. They are listed in the file 'bruker2nifti/requirements.txt', and you can install them all easily with one line command.
 + Type `pip install -r bruker2nifti/requirements.txt` (open the file bruker2nifti/requirements.txt if you are curious to see the libraries you are installing in your virtual environment).
