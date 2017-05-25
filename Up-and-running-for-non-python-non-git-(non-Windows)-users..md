@@ -1,6 +1,7 @@
 
 > "An expert is a person who has found out by his own painful experience all the mistakes that one can make in a very narrow field." -Niels Bohr
 
+#### Create your local repository, create a python virtual environment, install the required libraries and run
 
 + Install git for your platform https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 + Open a terminal (to know more about terminal https://www.learnenough.com/command-line-tutorial)
@@ -21,11 +22,31 @@ To play around type `python` to invoke python, type `2+2` and read `4`, finally 
 
 What is still missing are the libraries that the repository bruker2nifti requires. You will be glad to read that you do not need to download and install them individually. They are listed in the file 'bruker2nifti/requirements.txt', and you can install them all easily with one line command.
 + Type `pip install -r bruker2nifti/requirements.txt` (open the file bruker2nifti/requirements.txt if you are curious to see the libraries you are installing in your virtual environment).
++ test everything works typing `nosetests` in the prompt of the virtual environment. This will run a set of tests implemented inside the code and should provide a final OK.
 + finally type `python bruker2nifti/parsers/bruker2nii.py -h` to run the help of the parser that is exposing the main converter.
 + If your Bruker study is under /folder/input/bruker_study/subjet_name and you want to have it converted in the folder /folder/output/ please type:
 ```
 python bruker2nifti/parsers/bruker2nii.py -i /folder/input/bruker_study/subjet_name -o /folder/output/
 ```
 Now under /folder/output/ you should find the study converted.
+
+Please send me an email for any problem (or raise an issue on github: https://help.github.com/articles/creating-an-issue/). 
+
+#### Update the code to the latest version
+
+After some days you downloaded the code, you may not have anymore the latest version respect to the one on the remote repository.
+To always have the latest version of the code, type
+```
+git log 
+```
+and take a screenshot of the outcome.
+Then type
+```
+git pull origin master
+```
+in the directory where you downloaded the code, to get the final version.
+The latest version should always be better than the previous one. In case the latest version you pulled is not working correctly, or it is worst than the previous one, please send me the screen-shot via email explaining the problem.
+
+#### Notes
 
 A pessimistic note: many things may have gone badly so that you do not have a properly converted study, there can be versions clashing, bugs in the code, version of ParaVision and scanner settings that are not addressed in this version of the converter, things that I did not addressed in this wiki page and more. In trying to find a solution please note that you have a copy of an open source code and you can report bugs, open issues, blame me a lot, improve this wiki page, and try and find new solutions to your case that other users may benefit.
