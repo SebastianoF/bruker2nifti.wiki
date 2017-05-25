@@ -45,7 +45,7 @@ Then type
 git pull origin master
 ```
 in the directory where you downloaded the code, to get the final version.
-The latest version should always be better than the previous one. In case the latest version you pulled is not working correctly, or it is worst than the previous one, please send me the screen-shot via email explaining the problem.
+The latest version should always be better than the previous one. In case the latest version you pulled is not working correctly, or it is worst than the previous one, please send me the screen-shot via email, and explain me the problem.
 
 #### Notes
 
