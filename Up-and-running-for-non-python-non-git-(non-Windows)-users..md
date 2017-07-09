@@ -1,4 +1,13 @@
 
+## Using the graphical user interface
+
+Double click on *gui_run_setupper_MAC* if on MAC or *gui_run_setupper_LINUX* if on Linux.
+Wait for the creation of the virtualenvironment and the launcher.
+Double click on *runGUIbru2nii*.
+
+## Alternative: running from command line
+
+
 > "An expert is a person who has found out by his own painful experience all the mistakes that one can make in a very narrow field." -Niels Bohr
 
 #### Create your local repository, create a python virtual environment, install the required libraries and run
