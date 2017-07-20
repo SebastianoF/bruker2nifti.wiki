@@ -5,7 +5,7 @@ not always tested).
 The choice of Python programming language is after personal preferences, the availability of nibabel library,
 the availability of dictionaries (mapping) type and numpy arrays, that appears to be
 the best option to parse the textfiles of Paravision into easily accessible structures while 
-keeping the same original naming convention.  
+keeping the original naming convention.  
 
 
 ### Definitions <a name="def"></a>
