@@ -26,7 +26,7 @@ To convert one of the test study, enter in an python or ipython session of a dis
 
     root_dir = '/path/to/bruker2nifti/repo'
     pfo_study_in = os.path.join(root_dir, 'test_data', 'bru_banana')
-    pfo_study_out = os.path.join(root_dir, 'test_data', 'nifti_banana')
+    pfo_study_out = '/path/to/some/existing/folder/where/conversion/will/happen'
 
     # instantiate a converter - if you do not want to use the default study name in visu_pars set the study name here.
     bru = Bruker2Nifti(pfo_study_in, pfo_study_out, study_name='banana')
