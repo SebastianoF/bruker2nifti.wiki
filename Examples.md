@@ -22,9 +22,9 @@ To convert one of the test study, enter in an python or ipython session of a dis
 ``` 
     import os
 
-    from definitions import root_dir  # root directory of the code
     from bruker2nifti.converter import Bruker2Nifti
-    
+
+    root_dir = '/path/to/bruker2nifti/repo'
     pfo_study_in = os.path.join(root_dir, 'test_data', 'bru_banana')
     pfo_study_out = os.path.join(root_dir, 'test_data', 'nifti_banana')
 
