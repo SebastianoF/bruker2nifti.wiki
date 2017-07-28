@@ -36,10 +36,7 @@ build the nifti are stored in an intermediate structure, called struct (yes, I k
 create and save the nifti image(s) and the file.
 + **bruker2nifti._utils.py** contains the utils, whose core is the method indian_file_parser component of the bridge 
 parsing the text contained in the main raw bruker structure into dictionaries.
-+ **bruker2nifti.scan_converter.py** contains the code to convert a single scan.
-The main method convert_a_scan put togheter the main components get_info_and_img_data, write_info and write_to_nifti.
-+ **bruker2nifti.study_converter.py** contains the code to convert a study.
-The main method convert_a_study browse the study folder and apply convert_a_scan to all the scans contained.
++ **bruker2nifti.converter.py** Facade to collect users preferences on the conversion and accessing the core methods for the conversion (scan_to_struct, write_struct). Its main method, self.convert(), browses the study folder and apply convert_a_scan to all the scans contained.
 Results are saved in a folder structure homologous to bruker study with the files converted to nifti.
 + The folder **parsers** contains some parsers that can be used to access the method directly
 from command line.
