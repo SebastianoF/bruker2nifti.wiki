@@ -3,9 +3,9 @@ Welcome to bruker2nifti wiki pages!
 
 + [Code Rationale, definitions and code structure](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure)
 
-+ [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
-
 + [More installation details](https://github.com/SebastianoF/bruker2nifti/wiki/More-about-how-to-install)
+
++ [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
 
 + [Notes about the ParaVision format](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format)
 
