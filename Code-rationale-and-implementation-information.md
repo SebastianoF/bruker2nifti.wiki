@@ -1,7 +1,6 @@
 ### Code rationale <a name="rationale"></a>
 
-The code is written an runs in python 2.7 (cross compatibility with python 3 is implemented but 
-not always tested).
+The code is written an runs in python 2.7 (cross compatibility with python 3 is implemented and tested with Travis-CI continuous integration).
 The choice of Python programming language is after personal preferences, the availability of nibabel library,
 the availability of dictionaries (mapping) type and numpy arrays, that appears to be
 the best option to parse the textfiles of Paravision into easily accessible structures while 
