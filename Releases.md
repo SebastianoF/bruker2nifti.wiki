@@ -7,8 +7,9 @@
 
 ------
 
-**v1.0.0** First shared version
+**v1.0.0** First pip installable
 + Python 2.7 only
-+ Graphical user interface and launcher creator
++ Released on pypi (wheels)
++ Graphical user interface and GUI launcher creator
 + Command line utilities
 + Nosetests coverage 65%
