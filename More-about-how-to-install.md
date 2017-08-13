@@ -10,7 +10,7 @@ pip install bruker2nifti
 ```
 git clone https://github.com/SebastianoF/bruker2nifti.git
 cd bruker2nifti-master
-python setup.py bdist_wheel  # do not use sdist due to clash with versioning.
+python setup.py bdist_wheel  # do not use sdist due to clash with git versioning query.
 cd ../
 pip install bruker2nifti/dist/bruker2nifti-XX.whl
 ```
