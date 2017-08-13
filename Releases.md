@@ -7,7 +7,7 @@
 
 ------
 
-**v1.0.0** First pip installable
+**v1.0.0** First *pip installable* version
 + Python 2.7 only
 + Released on pypi (wheels)
 + Graphical user interface and GUI launcher creator
