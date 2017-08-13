@@ -5,10 +5,14 @@ Welcome to bruker2nifti wiki pages!
 
 + [More installation details](https://github.com/SebastianoF/bruker2nifti/wiki/More-about-how-to-install)
 
++ [Up and running for non-Python developers](https://github.com/SebastianoF/bruker2nifti/wiki/Up-and-running-for-non-Python-developers.)
+
 + [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
 
 + [Notes about the ParaVision format](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format)
 
 + [Notes about image orientation](https://github.com/SebastianoF/bruker2nifti/wiki/About-the-image-orientation:-from-ParaVision-to-Nifti)
+
++ [Releases](https://github.com/SebastianoF/bruker2nifti/wiki/Releases)
 
 + [Work in progress](https://github.com/SebastianoF/bruker2nifti/wiki/Work-in-progress-and--Future-work)
