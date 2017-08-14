@@ -3,7 +3,7 @@ Welcome to bruker2nifti wiki pages!
 
 + [Code Rationale, definitions and code structure](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure)
 
-+ [More installation details](https://github.com/SebastianoF/bruker2nifti/wiki/More-about-how-to-install)
++ [Installing the development version](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-latest-updates-and-in-development-mode)
 
 + [Up and running for non-Python developers](https://github.com/SebastianoF/bruker2nifti/wiki/Up-and-running-for-non-Python-developers.)
 
