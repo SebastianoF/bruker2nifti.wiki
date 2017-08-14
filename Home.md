@@ -9,6 +9,8 @@ Welcome to bruker2nifti wiki pages!
 
 + [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
 
++ [Graphical User Interface Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples)
+
 + [Notes about the ParaVision format](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format)
 
 + [Notes about image orientation](https://github.com/SebastianoF/bruker2nifti/wiki/About-the-image-orientation:-from-ParaVision-to-Nifti)
