@@ -46,8 +46,7 @@ Where `verbose` is the amount of output that will be visualised at conversion ti
 
 If the attribute `correct_slope` is `True`, the grayscale intensity of each image will be corrected for the slope parameter stored in `visu_pars` (see [this](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format) wiki-page). By default the slope correction factor is saved in an external file to make easier applying the slope correction after the conversion.
 
-All the data to fill the header of a nifti image should be in the Bruker parameter file `visu_pars`.
-Nonetheless the user convert in a readable and Python-editable format also the Bruker parameter files called `acqp`, `reco` and `method` (see ParaVision manuals for further informations), setting the attributes `get_acqp`, `get_method` and `get_reco` to True.
+All the data to fill the header of a nifti image should be in the Bruker parameter file `visu_pars`. Nonetheless the user may want to convert in a readable and Python-editable format also some additional Bruker parameter files called `acqp`, `reco` and `method` (see ParaVision manuals for further informations). This can be done setting the attributes get_acqp, get_method and get_reco to True.
 
 There are two NifTi version: NifTi-1 and NifTi-2. The user can chose the output version changing the attribute of the attribute `nifti_version`.
 
