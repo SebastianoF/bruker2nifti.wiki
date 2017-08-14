@@ -1,10 +1,12 @@
 ## Installation instructions <a name="instructions"></a>
 
-+ The released version can be installed with pip via 
+You can install the latest (stable) release as a python library via pip, 
+or the most recent development version cloning this repository.
+
++ The stable released version can be installed with pip via 
 ```
 pip install bruker2nifti
 ```
-
 
 + To install the current development version ([virtualenvironment](http://docs.python-guide.org/en/latest/dev/virtualenvs/) suggested), clone the git repository, install the Python requirements via pip
 ```
@@ -19,9 +21,16 @@ where XX is the latest version downloaded.
 + To install it in development mode, enabling quick modifications.
 ```
 git clone https://github.com/SebastianoF/bruker2nifti.git
-cd bruker2nifti-master
+cd bruker2nifti
 pip install -e .
 ```
+This command will install Bruker2Nifti in 
+[*development mode*](https://packaging.python.org/tutorials/distributing-packages/#working-in-development-mode): 
+it will create a .egg-link in the deployment directory to the project 
+source code directory. Suggested in case you want to make some modifications to the code, and see the effects without 
+re-installing each time.
+
+
 + To verify that it has been installed in your libraries, see the list of libraries installed:
 ```
 pip list
