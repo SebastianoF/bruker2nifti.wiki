@@ -60,7 +60,6 @@ To check that the list of scans and the scans names automatically selected fille
 ```
 >>> print(bru.scans_list)
 >>> print(bru.list_new_name_each_scan)
->>> print(bru.list_new_nifti_file_names)
 ```
 
 Finally you can call the conversion method with 
@@ -95,7 +94,6 @@ if __name__ == '__main__':
     # Check that the list of scans and the scans names automatically selected makes some sense:
     print(bru.scans_list)
     print(bru.list_new_name_each_scan)
-    print(bru.list_new_nifti_file_names)
     # call the function convert, to convert the study:
     bru.convert()
 
