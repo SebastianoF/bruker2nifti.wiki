@@ -79,8 +79,8 @@ from bruker2nifti.converter import Bruker2Nifti
 
 if __name__ == '__main__':
     root_dir = '/path/to/bruker2nifti/repo'
-    pfo_study_in = os.path.join(root_dir, 'test_data', 'bru_banana')
-    pfo_study_out = '/path/to/some/existing/folder/where/conversion/will/happen'
+    pfo_study_in = os.path.join(<data_folder>, 'raw', 'McGill_Orientation', 'a20130329_APM_DEV_Orient.j71')
+    pfo_study_out = <destination_folder>
 
     # instantiate a converter
     bru = Bruker2Nifti(pfo_study_in, pfo_study_out, study_name='my_study')
@@ -110,7 +110,12 @@ Type
 ```
 bruker2nii -h
 ```
-for help and see the options of the parser.
+for help and see the options of the parser. To convert the study of the example above type:
+
+```
+bruker2nifti -i os.path.join(<data_folder>, 'raw', 'McGill_Orientation', 'a20130329_APM_DEV_Orient.j71') -o <destination_folder> -study_name my_study -nifti_version 1 -qform_code 1 -sform_code 2 -save_human_readable True -correct_slope True -verbose 1
+```
+
 
 ### Converting via Graphical User Interface
 
