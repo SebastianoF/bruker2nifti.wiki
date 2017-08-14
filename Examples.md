@@ -11,12 +11,67 @@ In the following lines we will convert the images accessing bruker2nifti via
 + Graphical User Interface (GUI).
 
 All you need:  
-+ The [dataset provided](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) downloaded in a `data_folder`.
-+ A python release with bruker2nifti installed
++ The [dataset provided](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) downloaded in a `<data_folder>`.
++ A python release with bruker2nifti installed.
++ A `<destination_folder>` where you want to store the converted data.
 
 ### Converting via Python command shell 
 
-All in the same Python module:
+Start a Python session, import `os` and import the class converter of bruker2nifti:
+```
+>>> import os
+>>> from bruker2nifti.converter import Bruker2Nifti
+```
+Save the folder link to the Bruker study and where you want the study to be converted to NifTi:
+```
+>>> pfo_study_in = os.path.join(<data_folder>, 'raw', 'McGill_Orientation', 'a20130329_APM_DEV_Orient.j71')
+>>> pfo_study_out = <destination_folder>
+```
+Instantiate a converter. If you do not want to keep the input study name stored in the visu_pars parameter file of each experiment (or scan, see [this](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure) wiki-page for nomenclatures), and you rather prefer to change it to `my_study` you can change it there with the optional input variable `study_name`:
+```
+>>> bru = Bruker2Nifti(pfo_study_in, pfo_study_out, study_name='my_study')
+```  
+Access the attributes of the instance `bru` to change the conversion options (the one shown here are the default one):
+```
+>>> bru.verbose = 1
+>>> bru.correct_slope = True
+>>> bru.get_acqp = False
+>>> bru.get_method = False
+>>> bru.get_reco = False
+>>> bru.nifti_version = 1
+>>> bru.qform_code = 1
+>>> bru.sform_code = 2
+>>> bru.save_human_readable = True
+>>> bru.save_b0_if_dwi = True
+```
+Where `verbose` is the amount of output that will be visualised at conversion time (0 for minimal output, 1 for a fair amount, 2 for extra amount for debugging). 
+
+If the attribute `correct_slope` is `True`, the grayscale intensity of each image will be corrected for the slope parameter stored in `visu_pars` (see [this](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format) wiki-page). By default the slope correction factor is saved in an external file to make easier applying the slope correction after the conversion.
+
+All the data to fill the header of a nifti image should be in the Bruker parameter file `visu_pars`.
+Nonetheless the user convert in a readable and Python-editable format also the Bruker parameter files called `acqp`, `reco` and `method` (see ParaVision manuals for further informations), setting the attributes `get_acqp`, `get_method` and `get_reco` to True.
+
+There are two NifTi version: NifTi-1 and NifTi-2. The user can chose the output version changing the attribute of the attribute `nifti_version`.
+
+Q-form and S-form of the output NifTi can be changed via the class attributes `qform_code` and `sform_code`.
+
+Bruker parameter files are stored as dictionary in external files with the nifti image. To have also a human readable format where all the parameter are stored in alphabetical order in a .txt file, the attribute `save_human_readable` must stay True.
+
+Converted images can be very large, in particular when DWI and slope corrected. If the scan is a DWI, by default also the first time-point (first four-dimensional point) can be saved in another image. To turn off this behaviour set the attribute `save_b0_if_dwi` to False
+
+To check that the list of scans and the scans names automatically selected filled makes some sense, you can ask them before the conversion with:
+```
+>>> print(bru.scans_list)
+>>> print(bru.list_new_name_each_scan)
+>>> print(bru.list_new_nifti_file_names)
+```
+
+Finally you can call the conversion method with 
+```
+bru.convert()
+```
+
+All in one Python module:
 ``` 
 import os
 
@@ -27,11 +82,11 @@ if __name__ == '__main__':
     pfo_study_in = os.path.join(root_dir, 'test_data', 'bru_banana')
     pfo_study_out = '/path/to/some/existing/folder/where/conversion/will/happen'
 
-    # instantiate a converter - if you do not want to use the default study name in visu_pars set the study name here.
-    bru = Bruker2Nifti(pfo_study_in, pfo_study_out, study_name='banana')
+    # instantiate a converter
+    bru = Bruker2Nifti(pfo_study_in, pfo_study_out, study_name='my_study')
     # select the options (attributes) you may want to change - the one shown below are the default one:
     bru.verbose = 2
-    bru.correct_slope = True
+    bru.correct_slope = False
     bru.get_acqp = False
     bru.get_method = False
     bru.get_reco = False
@@ -40,7 +95,6 @@ if __name__ == '__main__':
     bru.sform_code = 2
     bru.save_human_readable = True
     bru.save_b0_if_dwi = True
-    bru.correct_slope = False
     # Check that the list of scans and the scans names automatically selected makes some sense:
     print(bru.scans_list)
     print(bru.list_new_name_each_scan)
@@ -54,9 +108,9 @@ if __name__ == '__main__':
 
 Type
 ```
-python parsers/bruker2nii -h
+bruker2nii -h
 ```
-for help and see the options.
+for help and see the options of the parser.
 
 ### Converting via Graphical User Interface
 
