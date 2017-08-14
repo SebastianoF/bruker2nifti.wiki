@@ -1,1 +1,1 @@
-Coming soon
+![https://github.com/SebastianoF/bruker2nifti/blob/master/screenshots/gui_annotated.jpg](https://github.com/SebastianoF/bruker2nifti/blob/master/screenshots/gui_annotated.jpg)
