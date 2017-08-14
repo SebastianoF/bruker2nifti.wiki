@@ -1,29 +1,25 @@
-### From command line
+### Conversion Example
+A dataset of MR Bruker images where to test the code can be found [here](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau).
 
-Type
-```
-python parsers/bruker2nii -h
-```
-for help and see the options.
+In the following lines we will convert the images accessing bruker2nifti via  
 
-You can convert a study from the parsers without any installation, with 
-```
-python parsers/bruker2nii -i path/to/bruker/study -o path/to/output/folder
-```
-To convert a scan, to modify the code or to call the code with an import within other python module it is recommended to
-install the python package as a library following the next instructions.
++ Python command shell, 
++ Command Line Utility (CLI) to integrate it in a bash script,
++ Graphical User Interface (GUI).
 
-### In a python module
+All you need:  
++ The [dataset provided](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) downloaded in a `data_folder`.
++ A python release with bruker2nifti installed
 
-You can add the bruker2nifti folder in your PYTHONPATH, or you can install 
-the converter as a library (next section more instructions on this).
+### Converting via Python command shell 
 
-To convert one of the test study, enter in an python or ipython session of a distribution with the required libraries installed the following lines:
+All in the same Python module:
 ``` 
-    import os
+import os
 
-    from bruker2nifti.converter import Bruker2Nifti
+from bruker2nifti.converter import Bruker2Nifti
 
+if __name__ == '__main__':
     root_dir = '/path/to/bruker2nifti/repo'
     pfo_study_in = os.path.join(root_dir, 'test_data', 'bru_banana')
     pfo_study_out = '/path/to/some/existing/folder/where/conversion/will/happen'
@@ -50,3 +46,32 @@ To convert one of the test study, enter in an python or ipython session of a dis
     bru.convert()
 
 ```
+
+
+
+### Converting via Graphical User Interface
+
+Check the next [wiki-page](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples) to convert the data_set examples with the GUI.
+
+
+
+
+Type
+```
+python parsers/bruker2nii -h
+```
+for help and see the options.
+
+You can convert a study from the parsers without any installation, with 
+```
+python parsers/bruker2nii -i path/to/bruker/study -o path/to/output/folder
+```
+To convert a scan, to modify the code or to call the code with an import within other python module it is recommended to
+install the python package as a library following the next instructions.
+
+### In a python module
+
+You can add the bruker2nifti folder in your PYTHONPATH, or you can install 
+the converter as a library (next section more instructions on this).
+
+To convert one of the test study, enter in an python or ipython session of a distribution with the required libraries installed the following lines:
