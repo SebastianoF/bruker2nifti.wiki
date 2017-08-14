@@ -5,6 +5,7 @@
 + Travis-CI for continuous integration
 + Help reference in the Graphical User Interface
 + Coverage - in progress
++ BUGS corrected: removed blind parameter `-axis_direction` in the parser parameter
 
 ------
 
