@@ -1,4 +1,5 @@
-### Conversion Example
+### Conversion Examples
+
 A dataset of MR Bruker images where to test the code can be found [here](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau).
 
 In the following lines we will convert the images accessing bruker2nifti via  
@@ -47,14 +48,7 @@ if __name__ == '__main__':
 
 ```
 
-
-
-### Converting via Graphical User Interface
-
-Check the next [wiki-page](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples) to convert the data_set examples with the GUI.
-
-
-
+### Converting via Command Line Utility
 
 Type
 ```
@@ -62,16 +56,7 @@ python parsers/bruker2nii -h
 ```
 for help and see the options.
 
-You can convert a study from the parsers without any installation, with 
-```
-python parsers/bruker2nii -i path/to/bruker/study -o path/to/output/folder
-```
-To convert a scan, to modify the code or to call the code with an import within other python module it is recommended to
-install the python package as a library following the next instructions.
+### Converting via Graphical User Interface
 
-### In a python module
+Check the next [wiki-page](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples) to convert the data_set examples with the GUI.
 
-You can add the bruker2nifti folder in your PYTHONPATH, or you can install 
-the converter as a library (next section more instructions on this).
-
-To convert one of the test study, enter in an python or ipython session of a distribution with the required libraries installed the following lines:
