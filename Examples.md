@@ -115,7 +115,7 @@ for help and see the options of the parser. To convert the study of the example 
 ```
 bruker2nifti -i <data_folder>/raw/McGill_Orientation/a20130329_APM_DEV_Orient.j71 -o <destination_folder> -study_name my_study -nifti_version 1 -qform_code 1 -sform_code 2 -save_human_readable True -correct_slope True -verbose 1
 ```
-
+Via the CLI the user can also convert only a single scan invoking `bruker2nifti`.
 
 ### Converting via Graphical User Interface
 
