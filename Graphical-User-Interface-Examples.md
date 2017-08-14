@@ -12,4 +12,8 @@ In clock-wise direction:
 
 + **NifTi-1 NifTi-2 output selector:** There are two NifTi version: [NifTi-1](https://nifti.nimh.nih.gov/nifti-1) and [NifTi-2](https://nifti.nimh.nih.gov/nifti-1). The user can chose the output version changing the attribute of the attribute nifti_version.
 
++ **Correct the slope:** Check [this](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format) for more information about the 'slope' of a Bruker scan.
+
+To try the interface on real data, you can download this [examples dataset](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau).
+
 
