@@ -10,7 +10,9 @@ As specified in the ParaVision manual, all the relevant information to process a
 2) The signs of the first two columns are imposed to be negative, and the third to be be positive - according to the fact that the provided transformation is DICOM-like (LPS) instead of NIFTI like (RAS)
 (Left/Right, Anterior/Posterior, Inferior/Superior).
 
--------- optional changes ----------
+-------- Options ----------
+- in the current version these options can not be accessed from the graphical user interface or the command line utility. 
+To modify the [default value] they need to be changed in the source code.
 
 3) frame_body_as_frame_head [False]: if True, the last 2 columns of the rotational part of M are switched. According to the fact we are dealing with quadrupeds and not with humans,
 we need to switch the Anterior-Posterior with the Inferior-Superior direction.
@@ -21,7 +23,7 @@ Reason why this must be considered for a correct orientation and must be conside
 tuned to 'Head_Prone' even if the sample is supine to purposely switch from radiological to neurological coordinate systems.
 E.G. If the subject is Prone and the scanner technician wants to have the coordinates in neurological he/she may consciously hack the variable vc_subject_position to 'Head_Supine'.
 
-5) keep_same_det [True]: Finally, for safety, we can impose the same determinant as the input matrix.
+5) keep_same_det [True]: Finally, for safety, the same determinant of the input VisuCoreOrientation can be imposed on the final output M, switching the L/R direction if there is a mismatch.
 
 
 -------
