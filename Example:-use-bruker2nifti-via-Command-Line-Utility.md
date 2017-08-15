@@ -1,8 +1,7 @@
+In this example we use the publicly available dataset [bruker2nifti_qa](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau).
 + `<data_folder>` contains the study to convert.
 + `<destination_folder>` is where the converted study will be stored.
-+ In this example we use the publicly available dataset [bruker2nifti_qa](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau). 
-+ [Definitions](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure#definitions-) of **scan**, **study** and **experiment**.
-+ [How to install](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-stable-version-and-development-version) bruker2nifti.
++ Please see the [Definitions](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure#definitions-) of **scan**, **study** and **experiment**.
 
 ### convert a study 
 ```
