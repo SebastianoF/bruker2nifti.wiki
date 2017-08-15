@@ -1,0 +1,15 @@
+
+### Useful links:
++ [nifti format](https://nifti.nimh.nih.gov/nifti-1): official documentation.
++ [nifti format](https://brainder.org/2012/09/23/the-nifti-file-format/): unofficial documentation.
++ [nibabel](http://nipy.org/nibabel/): neuroimaging python library. 
++ [bruker format info](http://imaging.mrc-cbu.cam.ac.uk/imaging/FormatBruker): one of the few places where to find 
+information about Bruker format, other than the official documentation stored under 
+<PvInstDir>/prog/docu/english/pvman/D/Docs/D02_PvParams.pdf of the ParaVision installation. 
+
+### Other available ope source Bruker converter:
++ [pvconv](https://github.com/matthew-brett/pvconv): from Bruker to Analyze, Perl.
++ [Bru2Nii](https://github.com/neurolabusc/Bru2Nii): from Bruker to Nifti, written in Pascal. 
++ [mpi](https://github.com/francopestilli/mpi): from Bruker to Vistasoft or Analyze in Matlab. Conversion is based on the parameters contained in the **reco** parameter file. This
+parameter file exists only if the image was created using ParaVision reconstruction.
++ [Bruker2nifti](https://github.com/CristinaChavarrias/Bruker2nifti): from Bruker to Nifti, Matlab (not maintained anymore?).
