@@ -1,14 +1,17 @@
-## Installation instructions <a name="instructions"></a>
+### Stable version
 
-You can install the latest (stable) release as a python library via pip, 
-or the most recent development version cloning this repository.
+You can install the latest (stable) release as a python library via the package manager pip
 
-+ The stable released version can be installed with pip via 
+The stable released version can be installed with [pip](https://en.wikipedia.org/wiki/Pip_(package_manager)) using 
 ```
 pip install bruker2nifti
 ```
+(installing inside a python [virtualenvironment](http://docs.python-guide.org/en/latest/dev/virtualenvs/) is warmly recommended).
 
-+ To install the current development version ([virtualenvironment](http://docs.python-guide.org/en/latest/dev/virtualenvs/) suggested), clone the git repository, install the Python requirements via pip
+### Development version
+
+To install the current development version, clone the git repository and install the Python requirements via pip
+with
 ```
 git clone https://github.com/SebastianoF/bruker2nifti.git
 cd bruker2nifti-master
@@ -18,7 +21,9 @@ pip install bruker2nifti/dist/bruker2nifti-XX.whl
 ```
 where XX is the latest version downloaded.
 
-+ To install it in development mode, enabling quick modifications.
+#### Development version in development mode
+
+To install the development version in development mode:
 ```
 git clone https://github.com/SebastianoF/bruker2nifti.git
 cd bruker2nifti
@@ -30,18 +35,16 @@ it will create a .egg-link in the deployment directory to the project
 source code directory. Suggested in case you want to make some modifications to the code, and see the effects without 
 re-installing each time.
 
+#### Final check
 
 + To verify that it has been installed in your libraries, see the list of libraries installed:
 ```
-pip list
+pip freeze
 ```
-+ To verify that that it works:
-```    
-python
->>> import bruker2nifti
-```
++ To verify that that it works correctly you can check the [examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples). 
 
-+ To uninstall:
+
+#### Uninstall
 ```
 pip uninstall bruker2nifti
 ```
