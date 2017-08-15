@@ -1,7 +1,7 @@
 The study to convert is in `<data_folder>`; `<destination_folder>` is where you want to have your data converted.
 In this example we will use the data from [this](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau) publicly available dataset. 
 
-See [this](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure) wiki-page for **scan**, **study**, **experiment** nomenclatures.
+See the [definitions](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure#definitions-) os **scan**, **study** and **experiment**.
 
 ### Start a Python session
 Open a terminal and type `python` (or `ipython` if the 
