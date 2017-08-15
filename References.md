@@ -13,3 +13,4 @@ information about Bruker format, other than the official documentation stored un
 + [mpi](https://github.com/francopestilli/mpi): from Bruker to Vistasoft or Analyze in Matlab. Conversion is based on the parameters contained in the **reco** parameter file. This
 parameter file exists only if the image was created using ParaVision reconstruction.
 + [Bruker2nifti](https://github.com/CristinaChavarrias/Bruker2nifti): from Bruker to Nifti, Matlab (not maintained anymore?).
++ [Bruker2nifti.m](https://github.com/HGGM-LIM/fmrat/tree/master/code/Bruker2nifti.m) Matlab converter embedded in *fMrat*, an extension of [SPM](http://www.fil.ion.ucl.ac.uk/spm/) for pre-clinical fMRI rat time-series.
