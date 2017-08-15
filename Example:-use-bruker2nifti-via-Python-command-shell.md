@@ -1,20 +1,27 @@
-### Example: use bruker2nifti via Python command shell 
+The study to convert is in `<data_folder>`; `<destination_folder>` is where you want to have your data converted.
+In this example we will use the data from [this](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau) publicly available dataset. 
 
-Start a Python session typing `python` (or `ipython` if the 
+See [this](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure) wiki-page for **scan**, **study**, **experiment** nomenclatures.
+
+#### Start a Python session
+Open a terminal and type `python` (or `ipython` if the 
 [interactive command](https://en.wikipedia.org/wiki/IPython) to console, import `os` and import the class converter of bruker2nifti:
 ```
 >>> import os
 >>> from bruker2nifti.converter import Bruker2Nifti
 ```
+#### Links the folder path to Python variables
 Save the folder link to the Bruker study and where you want the study to be converted to NifTi:
 ```
 >>> pfo_study_in = os.path.join(<data_folder>, 'raw', 'McGill_Orientation', 'a20130329_APM_DEV_Orient.j71')
 >>> pfo_study_out = <destination_folder>
 ```
-Instantiate a converter. If you do not want to keep the input study name stored in the visu_pars parameter file of each experiment (or scan, see [this](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure) wiki-page for nomenclatures), and you rather prefer to change it to `my_study` you can change it there with the optional input variable `study_name`:
+#### Instantiate a converter 
+If you do not want to keep the input study name stored in the visu_pars parameter file of each experiment, and you rather prefer to change it to `my_study` you can change it there with the optional input variable `study_name`:
 ```
 >>> bru = Bruker2Nifti(pfo_study_in, pfo_study_out, study_name='my_study')
 ```  
+#### Change the converter options
 Access the attributes of the instance `bru` to change the conversion options (the one shown here are the default one):
 ```
 >>> bru.verbose = 1
@@ -42,12 +49,13 @@ Bruker parameter files are stored as dictionary in external files with the nifti
 
 Converted images can be very large, in particular when DWI and slope corrected. If the scan is a DWI, by default also the first time-point (first four-dimensional point) can be saved in another image. To turn off this behaviour set the attribute `save_b0_if_dwi` to False
 
+#### Check
 To check that the list of scans and the scans names automatically selected filled makes some sense, you can ask them before the conversion with:
 ```
 >>> print(bru.scans_list)
 >>> print(bru.list_new_name_each_scan)
 ```
-
+#### Convert
 Finally you can call the conversion method with 
 ```
 bru.convert()
