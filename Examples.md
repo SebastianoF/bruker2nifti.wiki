@@ -1,20 +1,14 @@
-### Conversion Examples
+### Materials
 
-A dataset of MR Bruker images where to test the code can be found [here](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau).
-
-In the following lines we will convert the images accessing bruker2nifti via  
-
-+ Python command shell, 
-+ Command Line Utility (CLI) to integrate it in a bash script,
-+ Graphical User Interface (GUI).
-
-All you need:  
-+ The [dataset provided](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) downloaded in a `<data_folder>`.
-+ A python release with bruker2nifti installed.
+All you need to run some examples is :  
++ A [dataset](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) of MR Bruker images where to test the code (thanks to Mikaël Naveau).
++ A python release with bruker2nifti installed (see [how to install](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-latest-updates-and-in-development-mode)).
 + A `<destination_folder>` where you want to store the converted data.
 
+### Examples
 
-### Converting via Graphical User Interface
+Bruker2nifti can convert a dataset can be converted in several ways:
 
-Check the next [wiki-page](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples) to convert the data_set examples with the GUI.
-
++ [Python command shell](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-via-Python-command-shell).
++ [Command Line Utility (CLI)](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-via-Command-Line-Utility).
++ [Graphical User Interface (GUI)](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples).
