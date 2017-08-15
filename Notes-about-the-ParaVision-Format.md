@@ -54,16 +54,16 @@ where each folder numbered 1 to 6 is an **experiment** or **scan**, whose sub-st
 │   └── visu_pars
 ```
 Under pdata the (unzipped) file **2dseq** contains the information of the image volume. **d3proc** contains a summary of 
-the relevant information relate to the volume (lacking of orientation and resolution, among others; beware some converter uses
-only the d3proc to reconstruct the new image. In ParaVision version 6 some sub-scans may not have the d3proc file, as in the structure example below
-moreover the d3proc is deprecated and will be entirely removed from the next ParaVision version software). 
+the relevant information relate to the volume (lacking of orientation and resolution, among others); beware some converters use
+only the d3proc to reconstruct the converted image. In ParaVision version 6 some sub-scans may not have the d3proc file at all (as in the structure example below), as it is deprecated and will be entirely removed from the next ParaVision version software.
+
 
 The Bruker structure contains more information than the one required to fill a
 nifti header (unique identifier, scanner setting, location, users, sample or subject scanned biometrics
 can appear in the Bruker raw data, if filled when scanning the data).
 To obtain relevant information to fill the nifti header (and b-values and b-vectors if any) only 
 the information from **visu_pars** should be considered, as when the ParaVision embedded DICOM converter is used, 
-only the **visu_pars** file is considered by the DICOM-converter..
+only the **visu_pars** file is considered by the DICOM-converter.
 For completeness we will parse into numpy dictionaries (and human readable .txt files if required) also the parameters 
 in **method**, **acqp** and **reco**.
 
@@ -76,7 +76,6 @@ integer remaining is stored:
 real_value_acquired[slice_j][x] = data_integer_reminder[slice_j][x] * float_slope[slice_j][x]
 
 (where = is an almost equal, the small loss in accuracy is justified by the huge amount of space saved)
-
 
 
 ### Examples of differencies between 5 and 6 in the parameters files are:
@@ -104,3 +103,6 @@ whereas in pv6 is:
 ```
 ##$ACQ_time=<2017-03-07T19:56:48,575+0100>
 ```
+
+Bruker2nifti deals with them both.
+
