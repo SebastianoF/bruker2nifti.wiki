@@ -40,4 +40,4 @@ Results are saved in a folder structure homologous to bruker study with the file
 + The folder **parsers** contains some parsers that can be used to access the method directly
 from command line.
 
-API can be found [here](http://bruker2nifti.readthedocs.io/en/latest/).
+[API here](http://bruker2nifti.readthedocs.io/en/latest/).
