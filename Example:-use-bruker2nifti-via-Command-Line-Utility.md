@@ -3,7 +3,7 @@ In this example we use the publicly available dataset [bruker2nifti_qa](https://
 + `<destination_folder>` is where the converted study will be stored.
 + Please see the [Definitions](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure#definitions-) of **scan**, **study** and **experiment**.
 
-### convert a study 
+### Convert a study 
 Invoke the help of the Command Line Utility:
 ```
 bruker2nii -h
