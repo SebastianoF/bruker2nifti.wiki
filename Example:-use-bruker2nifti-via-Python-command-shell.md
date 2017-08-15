@@ -1,5 +1,5 @@
 The study to convert is in `<data_folder>`; `<destination_folder>` is where you want to have your data converted.
-In this example we will use the data from [this](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau) publicly available dataset. 
+In this example we will use the data from [this publicly available dataset](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau). 
 
 See the [definitions](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure#definitions-) os **scan**, **study** and **experiment**.
 
