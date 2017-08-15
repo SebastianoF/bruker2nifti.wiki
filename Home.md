@@ -11,7 +11,7 @@ Welcome to bruker2nifti wiki pages!
     - [Example via Command Line Utility (CLI)](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-via-Command-Line-Utility).
     - [Example via Graphical User Interface (GUI)](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples).
 
-+ [Up and running for non-Python developers](https://github.com/SebastianoF/bruker2nifti/wiki/Up-and-running-for-non-Python-developers).
++ [Up and running for non-Python developers](https://github.com/SebastianoF/bruker2nifti/wiki/Up-and-running-for-non-Python-developers.).
 
 + [Notes about the ParaVision format](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format)
 
