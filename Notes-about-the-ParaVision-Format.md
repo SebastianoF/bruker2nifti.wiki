@@ -67,7 +67,7 @@ only the **visu_pars** file is considered by the DICOM-converter.
 For completeness we will parse into numpy dictionaries (and human readable .txt files if required) also the parameters 
 in **method**, **acqp** and **reco**.
 
-### Slope
+## Slope
 
 Slope is a float or a vector that needs to be multiplied to the data, to obtain the data as they are acquired.
 To reduce the weight of an image, each slice can be divided by a common float factor, so that at each voxel only the
@@ -78,7 +78,7 @@ real_value_acquired[slice_j][x] = data_integer_reminder[slice_j][x] * float_slop
 (where = is an almost equal, the small loss in accuracy is justified by the huge amount of space saved)
 
 
-### Examples of differencies between 5 and 6 in the parameters files are:
+## Examples of differencies between 5 and 6 in the parameters files are:
 
 Under **methods** the attribute `PVM_SpatDimEnum` in pv5 appears as: 
 
