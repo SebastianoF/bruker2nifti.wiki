@@ -35,7 +35,7 @@ Access the attributes of the instance `bru` to change the conversion options (th
 >>> bru.save_human_readable = True
 >>> bru.save_b0_if_dwi = True
 ```
-- Where `verbose` is the amount of output that will be visualised at conversion time (0 for minimal output, 1 for a fair amount, 2 for extra amount for debugging). 
+- `verbose` is the amount of output that will be visualised at conversion time (0 for minimal output, 1 for a fair amount, 2 for extra amount for debugging). 
 
 - If the attribute `correct_slope` is `True`, the grayscale intensity of each image will be corrected for the slope parameter stored in `visu_pars` (see [this](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format) wiki-page). By default the slope correction factor is saved in an external file to make easier applying the slope correction after the conversion.
 
