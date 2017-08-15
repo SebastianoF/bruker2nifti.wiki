@@ -9,7 +9,7 @@ information about Bruker format, other than the official documentation stored un
 
 ### Other available open source Bruker converter:
 + [pvconv](https://github.com/matthew-brett/pvconv): from Bruker to Analyze, Perl.
-+ [Bru2Nii](https://github.com/neurolabusc/Bru2Nii): from Bruker to Nifti, written in Pascal. 
++ [Bru2Nii](https://github.com/neurolabusc/Bru2Nii): from Bruker to Nifti, written in Pascal and provided with Graphical User Interface. 
 + [mpi](https://github.com/francopestilli/mpi): from Bruker to Vistasoft or Analyze in Matlab. Conversion is based on the parameters contained in the **reco** parameter file. This
 parameter file exists only if the image was created using ParaVision reconstruction.
 + [Bruker2nifti](https://github.com/CristinaChavarrias/Bruker2nifti): from Bruker to Nifti, Matlab (not maintained anymore?).
