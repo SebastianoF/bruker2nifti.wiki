@@ -3,7 +3,7 @@
 As specified in the ParaVision manual, all the relevant information to process a scan and obtaining the NifTi header should be in the visu_pars Bruker parameter file(*).
 
 
-0) resolution, orientation and translation are parsed from visu_pars in separate arrays. They are combined together in a standard 4x4 matrix M (projective coordinate 3x3 rotational part + col vector of translation, last row is (0, 0, 0, 1)). 
+0) Resolution, orientation and translation are parsed from visu_pars in separate arrays. They are combined together in a [standard](http://nipy.org/nibabel/coordinate_systems.html) 4x4 matrix M. 
 
 1) The resulting matrix M is inverted, as switching from to ParaVision convention (scanner to image frame) to DICOM/Nifti (image to scanner frame).
 
