@@ -7,8 +7,10 @@ All you need to run some examples is :
 
 ### Examples
 
-Bruker2nifti can convert a dataset can be converted in several ways:
+Bruker2nifti can convert a dataset in three ways:
 
 + [Python command shell](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-via-Python-command-shell).
 + [Command Line Utility (CLI)](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-via-Command-Line-Utility).
 + [Graphical User Interface (GUI)](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples).
+
+Non-Python developers in need of converting a study can check the wiki-page [Up and running for non Python developers](https://github.com/SebastianoF/bruker2nifti/wiki/Up-and-running-for-non-Python-developers).
