@@ -14,6 +14,13 @@ In clock-wise direction:
 
 + **Correct the slope:** Check [this](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format) for more information about the 'slope' of a Bruker scan.
 
-To try the interface on real data, you can download this [examples dataset](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau).
+## Real data example:
+You can try the GUI on the publicly available dataset [bruker2nifti_qa](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) (thanks to Mikaël Naveau).
++ Populate `A` with the path to a study to convert.
++ Populate `B` with an existing folder.
+Please see the [Definitions](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure#definitions-) of **scan**, **study** and **experiment**.
+
+
+
 
 
