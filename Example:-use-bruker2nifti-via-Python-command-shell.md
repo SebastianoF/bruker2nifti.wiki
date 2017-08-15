@@ -3,25 +3,25 @@ In this example we will use the data from [this](https://gitlab.com/naveau/bruke
 
 See [this](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure) wiki-page for **scan**, **study**, **experiment** nomenclatures.
 
-#### Start a Python session
+### Start a Python session
 Open a terminal and type `python` (or `ipython` if the 
 [interactive command](https://en.wikipedia.org/wiki/IPython) to console, import `os` and import the class converter of bruker2nifti:
 ```
 >>> import os
 >>> from bruker2nifti.converter import Bruker2Nifti
 ```
-#### Links the folder path to Python variables
+### Links the folder path to Python variables
 Save the folder link to the Bruker study and where you want the study to be converted to NifTi:
 ```
 >>> pfo_study_in = os.path.join(<data_folder>, 'raw', 'McGill_Orientation', 'a20130329_APM_DEV_Orient.j71')
 >>> pfo_study_out = <destination_folder>
 ```
-#### Instantiate a converter 
+### Instantiate a converter 
 If you do not want to keep the input study name stored in the visu_pars parameter file of each experiment, and you rather prefer to change it to `my_study` you can change it there with the optional input variable `study_name`:
 ```
 >>> bru = Bruker2Nifti(pfo_study_in, pfo_study_out, study_name='my_study')
 ```  
-#### Change the converter options
+### Change the converter options
 Access the attributes of the instance `bru` to change the conversion options (the one shown here are the default one):
 ```
 >>> bru.verbose = 1
@@ -35,27 +35,27 @@ Access the attributes of the instance `bru` to change the conversion options (th
 >>> bru.save_human_readable = True
 >>> bru.save_b0_if_dwi = True
 ```
-Where `verbose` is the amount of output that will be visualised at conversion time (0 for minimal output, 1 for a fair amount, 2 for extra amount for debugging). 
+- Where `verbose` is the amount of output that will be visualised at conversion time (0 for minimal output, 1 for a fair amount, 2 for extra amount for debugging). 
 
-If the attribute `correct_slope` is `True`, the grayscale intensity of each image will be corrected for the slope parameter stored in `visu_pars` (see [this](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format) wiki-page). By default the slope correction factor is saved in an external file to make easier applying the slope correction after the conversion.
+- If the attribute `correct_slope` is `True`, the grayscale intensity of each image will be corrected for the slope parameter stored in `visu_pars` (see [this](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-ParaVision-Format) wiki-page). By default the slope correction factor is saved in an external file to make easier applying the slope correction after the conversion.
 
-All the data to fill the header of a nifti image should be in the Bruker parameter file `visu_pars`. Nonetheless the user may want to convert in a readable and Python-editable format also some additional Bruker parameter files called `acqp`, `reco` and `method` (see ParaVision manuals for further informations). This can be done setting the attributes get_acqp, get_method and get_reco to True.
+- All the data to fill the header of a nifti image should be in the Bruker parameter file `visu_pars`. Nonetheless the user may want to convert in a readable and Python-editable format also some additional Bruker parameter files called `acqp`, `reco` and `method` (see ParaVision manuals for further informations). This can be done setting the attributes get_acqp, get_method and get_reco to True.
 
-There are two NifTi version: [NifTi-1](https://nifti.nimh.nih.gov/nifti-1) and [NifTi-2](https://nifti.nimh.nih.gov/nifti-1). The user can chose the output version changing the attribute of the attribute `nifti_version`.
+- There are two NifTi version: [NifTi-1](https://nifti.nimh.nih.gov/nifti-1) and [NifTi-2](https://nifti.nimh.nih.gov/nifti-1). The user can chose the output version changing the attribute of the attribute `nifti_version`.
 
-Q-form and S-form of the output NifTi can be changed via the class attributes `qform_code` and `sform_code`.
+- Q-form and S-form of the output NifTi can be changed via the class attributes `qform_code` and `sform_code`.
 
-Bruker parameter files are stored as dictionary in external files with the nifti image. To have also a human readable format where all the parameter are stored in alphabetical order in a .txt file, the attribute `save_human_readable` must stay True.
+- Bruker parameter files are stored as dictionary in external files with the nifti image. To have also a human readable format where all the parameter are stored in alphabetical order in a .txt file, the attribute `save_human_readable` must stay True.
 
-Converted images can be very large, in particular when DWI and slope corrected. If the scan is a DWI, by default also the first time-point (first four-dimensional point) can be saved in another image. To turn off this behaviour set the attribute `save_b0_if_dwi` to False
+- Converted images can be very large, in particular when DWI and slope corrected. If the scan is a DWI, by default also the first time-point (first four-dimensional point) can be saved in another image. To turn off this behaviour set the attribute `save_b0_if_dwi` to False
 
-#### Check
+### Check
 To check that the list of scans and the scans names automatically selected filled makes some sense, you can ask them before the conversion with:
 ```
 >>> print(bru.scans_list)
 >>> print(bru.list_new_name_each_scan)
 ```
-#### Convert
+### Convert
 Finally you can call the conversion method with 
 ```
 bru.convert()
