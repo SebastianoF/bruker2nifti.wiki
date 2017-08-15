@@ -1,6 +1,6 @@
 ### Materials
 
-All you need to run some examples is :  
+All you need to run some examples is:  
 + A dataset of MR Bruker images where to test the code. [This dataset](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) is publicly available (thanks to Mikaël Naveau).
 + A python release with bruker2nifti installed (see [how to install](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-latest-updates-and-in-development-mode)).
 + A `<destination_folder>` where you want to store the converted data.
