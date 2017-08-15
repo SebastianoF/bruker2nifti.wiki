@@ -3,7 +3,7 @@ Welcome to bruker2nifti wiki pages!
 
 + [Code Rationale, definitions and code structure](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure)
 
-+ [Installing the development version](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-latest-updates-and-in-development-mode)
++ [Installing stable and development version](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-stable-version-and-development-version)
 
 + [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
 
