@@ -17,6 +17,8 @@ Welcome to bruker2nifti wiki pages!
 
 + [Notes about image orientation](https://github.com/SebastianoF/bruker2nifti/wiki/About-the-image-orientation:-from-ParaVision-to-Nifti)
 
++ [References](https://github.com/SebastianoF/bruker2nifti/wiki/References)
+
 + [Upcoming release](https://github.com/SebastianoF/bruker2nifti/wiki/Upcoming-release)
 
 + [Work in progress](https://github.com/SebastianoF/bruker2nifti/wiki/Work-in-progress-and--Future-work)
