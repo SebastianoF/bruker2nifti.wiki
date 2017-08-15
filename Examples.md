@@ -15,7 +15,8 @@ All you need:
 
 ### Converting via Python command shell 
 
-Start a Python session, import `os` and import the class converter of bruker2nifti:
+Start a Python session typing `python` (or `ipython` if the 
+[interactive command](https://en.wikipedia.org/wiki/IPython) to console, import `os` and import the class converter of bruker2nifti:
 ```
 >>> import os
 >>> from bruker2nifti.converter import Bruker2Nifti
