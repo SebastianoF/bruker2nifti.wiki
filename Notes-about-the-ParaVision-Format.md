@@ -104,5 +104,5 @@ whereas in pv6 is:
 ##$ACQ_time=<2017-03-07T19:56:48,575+0100>
 ```
 
-Bruker2nifti deals with them both.
+Bruker2nifti is programmed to parse both these cases.
 
