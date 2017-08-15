@@ -1,4 +1,4 @@
-### How the orientation is processed in the current version.
+### How the orientation is processed in the current version:
 
 As specified in the ParaVision manual, all the relevant information to process a scan and obtaining the NifTi header should be in the visu_pars Bruker parameter file(*).
 
