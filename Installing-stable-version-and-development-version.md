@@ -35,16 +35,13 @@ it will create a .egg-link in the deployment directory to the project
 source code directory. Suggested in case you want to make some modifications to the code, and see the effects without 
 re-installing each time.
 
-#### Final check
+### Final check
 
-+ To verify that it has been installed in your libraries, see the list of libraries installed:
-```
-pip freeze
-```
-+ To verify that that it works correctly you can check the [examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples). 
+- List the libraries in your environment, where you should find bruker2nifti with `pip freeze`.
 
+- Test the code on some [examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples). 
 
-#### Uninstall
+### Uninstall
 ```
 pip uninstall bruker2nifti
 ```
