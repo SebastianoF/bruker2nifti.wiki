@@ -21,7 +21,7 @@ embedded in the same processed image.
 
 **header**: header of the nifti format.
 
-**img_data**: data of the nifti format, stored in a 2d or 3d matrix.
+**img_data**: array data of the nifti format, stored in a 2d or 3d matrix.
 
 **struct**: intermediate structure (python dictionary) proposed in this code, aimed at collecting the information from 
 the raw Bruker and to progressively creating the nifti images.
