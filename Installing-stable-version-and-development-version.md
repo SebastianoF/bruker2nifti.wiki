@@ -14,7 +14,7 @@ To install the [current development version](https://github.com/SebastianoF/bruk
 with
 ```
 git clone https://github.com/SebastianoF/bruker2nifti.git
-cd bruker2nifti-master
+cd bruker2nifti
 python setup.py bdist_wheel  # do not use sdist due to clash with git versioning query.
 cd ../
 pip install bruker2nifti/dist/bruker2nifti-XX.whl
