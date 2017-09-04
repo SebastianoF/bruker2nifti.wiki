@@ -1,10 +1,8 @@
 ------
-
-**v1.0.1** NOT released yet, under development
-+ Python 3 and back compatible with Python 2.7
-+ Travis-CI for continuous integration
-+ Help reference in the Graphical User Interface
+**v1.1.0** NOT released yet, under development - minor release
 + Coverage testing - in progress
-+ BUGS corrected from the [previous version](https://github.com/SebastianoF/bruker2nifti/releases/tag/v1.0.0) (v1.0.0): removed blind parameter `-axis_direction` in the parser parameter. Removed wrong parameter update in the parser bruker2nifti.
-
++ Addressing issue [#11](https://github.com/SebastianoF/bruker2nifti/issues/11).
++ Addressing issue [#29](https://github.com/SebastianoF/bruker2nifti/issues/29).
+These issues will require a refactoring of the conversion method related to the affine matrix parsing and to the 
+offset and slope correction. While the converter works for vast majority of the input data, there are still some cases not covered.
 -----
