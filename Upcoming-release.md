@@ -6,4 +6,5 @@
 
 These issues will require a refactoring of the conversion method related to the affine matrix parsing and to the 
 offset and slope correction. While the converter works for vast majority of the input data, there are still some cases not covered.
+
 -----
