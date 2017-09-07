@@ -2,7 +2,7 @@
 
 In clock-wise direction:
 
-+ **Software version:** check this out as the Graphical User Interface (GUI) and the software functionality can have slight modifications from one version to another (for a list of enhancements and corrections from one version to another please check the [Releases](https://github.com/SebastianoF/bruker2nifti/wiki/Releases) wiki-page; to install the latest development version check [this](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-latest-updates-and-in-development-mode) wiki-page).
++ **Software version:** Graphical User Interface (GUI) and the software functionality can vary from one version to another (for the functionalities intended for the next release, please check [Upcoming-Releases](https://github.com/SebastianoF/bruker2nifti/wiki/Upcoming-release) wiki-page, for the list of current releases please check [releases](https://github.com/SebastianoF/bruker2nifti/releases); to install the latest development version check [this](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-latest-updates-and-in-development-mode) wiki-page).
 
 + **Web-page help:** this push-button will re-direct you to this page.
 
