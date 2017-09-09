@@ -1,7 +1,8 @@
 ### Code rationale <a name="rationale"></a>
 
 The code is written an runs in Python 2.7 and, from [version 1.0.1](https://github.com/SebastianoF/bruker2nifti/releases) in Python 3 (back compatible to 2.7).
-The choice of Python programming language is after personal preferences, the availability of nibabel library,
+
+The choice of Python as programming language is after personal preferences, the availability of nibabel library,
 the availability of dictionaries (mapping) type and numpy arrays, that appears to be
 the best option to parse the textfiles of Paravision into easily accessible structures while 
 keeping the original naming convention.
