@@ -19,7 +19,7 @@ Welcome to bruker2nifti wiki pages!
 
 + [Notes about slope and offset correction](https://github.com/SebastianoF/bruker2nifti/wiki/Notes-about-the-slope-and-offset-correction)
 
-+ [References](https://github.com/SebastianoF/bruker2nifti/wiki/References)
++ [References and other available open source Bruker converter](https://github.com/SebastianoF/bruker2nifti/wiki/References)
 
 + [Upcoming release](https://github.com/SebastianoF/bruker2nifti/wiki/Upcoming-release)
 
