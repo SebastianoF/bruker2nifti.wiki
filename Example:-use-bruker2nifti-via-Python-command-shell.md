@@ -41,7 +41,7 @@ Access the attributes of the instance `bru` to change the conversion options (th
 
 - All the data to fill the header of a nifti image should be in the Bruker parameter file `visu_pars`. Nonetheless the user may want to convert in a readable and Python-editable format also some additional Bruker parameter files called `acqp`, `reco` and `method` (see ParaVision manuals for further informations). This can be done setting the attributes get_acqp, get_method and get_reco to True.
 
-- There are two NifTi version: [NifTi-1](https://nifti.nimh.nih.gov/nifti-1) and [NifTi-2](https://nifti.nimh.nih.gov/nifti-1). The user can chose the output version changing the attribute of the attribute `nifti_version`.
+- There are two NifTi version: [NifTi-1](https://nifti.nimh.nih.gov/nifti-1) and [NifTi-2](https://nifti.nimh.nih.gov/nifti-2). The user can chose the output version changing the attribute of the attribute `nifti_version`.
 
 - Q-form and S-form of the output NifTi can be changed via the class attributes `qform_code` and `sform_code`.
 
