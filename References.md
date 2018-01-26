@@ -8,7 +8,7 @@ information about Bruker format, other than the official documentation stored un
 <PvInstDir>/prog/docu/english/pvman/D/Docs/D02_PvParams.pdf of the ParaVision installation. 
 
 ### Other available open source Bruker converter:
-+ [pvconv](https://github.com/matthew-brett/pvconv): from Bruker to Analyze, Perl. Needs d3proc, therefore obsoleted in PV 6 [(issue33)](https://github.com/SebastianoF/bruker2nifti/issues/33).
++ [pvconv](https://github.com/matthew-brett/pvconv): from Bruker to Analyze, Perl. Needs d3proc, therefore obsoleted in PV 6 see ([issue 33](https://github.com/SebastianoF/bruker2nifti/issues/33)).
 + [Bru2Nii](https://github.com/neurolabusc/Bru2Nii): from Bruker to Nifti, written in Pascal and provided with Graphical User Interface. Active and maintained alternative to the code proposed in this repository.
 + [mpi](https://github.com/francopestilli/mpi): from Bruker to Vistasoft or Analyze in Matlab. Conversion is based on the parameters contained in the **reco** parameter file. This
 parameter file exists only if the image was created using ParaVision reconstruction.
