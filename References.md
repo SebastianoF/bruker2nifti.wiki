@@ -15,3 +15,4 @@ parameter file exists only if the image was created using ParaVision reconstruct
 + [Bruker2nifti](https://github.com/CristinaChavarrias/Bruker2nifti): from Bruker to Nifti, Matlab (not maintained anymore?).
 + [Bruker2nifti.m](https://github.com/HGGM-LIM/fmrat/tree/master/code/Bruker2nifti.m) Matlab converter embedded in *fMrat*, an extension of [SPM](http://www.fil.ion.ucl.ac.uk/spm/) for pre-clinical fMRI rat time-series.
 + [mrtrix3/convert_bruker](https://github.com/MRtrix3/mrtrix3/blob/5b5ef203090fe8c615a7f35708422a50cc89eb00/bin/convert_bruker) a not easy to find Bruker to .mih format converter inside the [mrtrix3](https://github.com/MRtrix3) DWI analyses toolbox. Based as well on **reco** parameter file, not always available in Bruker file structures.
++ [dicomifier](https://github.com/lamyj/dicomifier) From bruker to DICOM and from DICOM to NifTI. Written in Python and C++
