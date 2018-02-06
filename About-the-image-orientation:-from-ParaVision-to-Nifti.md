@@ -1,6 +1,6 @@
 ### How the orientation is processed in the current version:
 
-As specified in the ParaVision manual, all the relevant information to process a scan and obtaining the NifTi header should be in the visu_pars Bruker parameter file(*).
+As specified in the ParaVision manual, all the relevant information to process a scan and obtaining the NifTi header should be in the visu_pars Bruker parameter file(*) (**).
 
 
 0) Resolution, orientation and translation are parsed from visu_pars in separate arrays. They are combined together in a [standard](http://nipy.org/nibabel/coordinate_systems.html) 4x4 matrix M. 
@@ -30,3 +30,4 @@ E.G. If the subject is Prone and the scanner technician wants to have the coordi
 
 
 (*) This axiom does not appear to be true in ParaVision 5.1: there the parameter RECO_transposition in the reco parameter file seems to not be correctly translated into the VisuCoreTransposition parameter in visu_pars (see issue [#11](https://github.com/SebastianoF/bruker2nifti/issues/11), pointed out by Chris Rorden).
+(**) This axiom does not appear to be true also in ParaVision 6. See issue [#33](https://github.com/SebastianoF/bruker2nifti/issues/33) and [#17](https://github.com/neurolabusc/Bru2Nii/issues/17) from Bru2nii. 
