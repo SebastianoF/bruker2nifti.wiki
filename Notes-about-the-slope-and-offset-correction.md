@@ -12,7 +12,7 @@ real_value_acquired[slice_j][x] = data_integer_reminder[slice_j][x] * float_slop
 
 In bruker2nifti the user can decide if applying the slope correction or not. This will provide an heavier image, with values closer to the one acquired.
 
-The correction for the offset is not currently implemented, and the offset values are parsed in the output files.
+The correction for the offset is currently implemented only in the dev branch. Will integrated in the master and released as next patch.
 
 **Note for DWI:** As a choice, when it is about DWI, in the current version (1.0.0dev and below), the slope correction is bypassed by default.
 This is done to avoid too large images to store and manage afterwards (in some cases 300x300x300x200 voxels of float), and almost unmanageable, while the result of the DTI processing was not having any significant improvement. See [issue #28]( https://github.com/SebastianoF/bruker2nifti/issues/28).
