@@ -1,10 +1,9 @@
 ------
-**v1.1.0** NOT released yet, under development - minor release
-+ Coverage testing - in progress
-+ Addressing issue [#11](https://github.com/SebastianoF/bruker2nifti/issues/11).
-+ Addressing issue [#29](https://github.com/SebastianoF/bruker2nifti/issues/29).
-
-These issues will require a refactoring of the conversion method related to the affine matrix parsing and to the 
-offset and slope correction. While the converter works for vast majority of the input data, there are still some cases not covered.
-
+**v1.0.3** NOT released yet, under development - minor release
++ Coverage testing - moved forward
++ Integrate `offset_correction` from dev branch.
++ add radio button for `sample_upside_down`
++ add radio button `mirror_left_right`
++ save dictionaries with pickle and as numpy array, after array casting.
+This after the insights on the non recoverability of all of the information from the visu_pars parameter files.
 -----
