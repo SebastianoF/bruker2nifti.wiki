@@ -8,4 +8,4 @@ Wait for the creation of the virtualenvironment and the launcher.
 
 + Double click on the launcher *OpenGUIbru2nii* that should have had appeared in the root folder of the code.
 
-**Note** This solution is critically dependent upon the user system. If something went wrong in these steps, please raise an issue explaining the problem [here](https://github.com/SebastianoF/bruker2nifti/issues).
+**Note** This solution is critically dependent upon the user system. If something went wrong in these steps, please contribute raising an issue and explaining the problem [here](https://github.com/SebastianoF/bruker2nifti/issues).
