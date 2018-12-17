@@ -4,7 +4,7 @@ In this example we use the publicly available dataset [bruker2nifti_qa](https://
 + Please see the [Definitions](https://github.com/SebastianoF/bruker2nifti/wiki/Code-rationale,-definitions-and-structure#definitions-) of **scan**, **study** and **experiment**.
 
 ### Convert a study 
-Invoke the help of the Command Line Utility:
+Invoke the help of the Command Line Interface:
 ```
 bruker2nii -h
 ```
