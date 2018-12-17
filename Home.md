@@ -8,7 +8,7 @@ Welcome to bruker2nifti wiki pages!
 + [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
 
     - [Example in a python session](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-in-a-python-(Ipython)-session).
-    - [Example via Command Line Utility (CLI)](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-via-Command-Line-Utility).
+    - [Example via Command Line Interface (CLI)](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-via-Command-Line-Interface).
     - [Example via Graphical User Interface (GUI)](https://github.com/SebastianoF/bruker2nifti/wiki/Graphical-User-Interface-Examples).
 
 + [Up and running for non-Python developers](https://github.com/SebastianoF/bruker2nifti/wiki/Up-and-running-for-non-Python-developers).
