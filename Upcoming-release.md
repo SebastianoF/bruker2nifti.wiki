@@ -4,5 +4,5 @@
 + add radio button `mirror_left_right`
 + save dictionaries with pickle and as numpy array, after array casting.
 + Address the problem of the slope correction for the DWI.
-This after the insights on the non recoverability of all of the information from the visu_pars parameter files.
+This after the insights on the non recoverability of all of the information from the visu_pars parameter files [EPIC].
 -----
