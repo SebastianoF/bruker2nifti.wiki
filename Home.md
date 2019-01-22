@@ -7,7 +7,7 @@ Welcome to bruker2nifti wiki pages!
 
 + [Testing and Continuous integration with Nosetests and Travis CI](https://github.com/SebastianoF/bruker2nifti/wiki/Code-Testing-and-Continuous-Integration-with-Nosetest)
 
-+ [Local testing and coverage with pytest and coverage](https://github.com/SebastianoF/bruker2nifti/wiki/Local-testing-and-coverage-with-pytest-and-coverage)
++ [Local testing and coverage with pytest and coveragerc](https://github.com/SebastianoF/bruker2nifti/wiki/Local-testing-and-coverage-with-pytest-and-coveragerc)
 
 + [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
 
