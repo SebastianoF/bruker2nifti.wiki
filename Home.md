@@ -5,6 +5,10 @@ Welcome to bruker2nifti wiki pages!
 
 + [Installing stable and development version](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-stable-version-and-development-version)
 
++ [Testing and Continuous integration with Nosetests and Travis CI](https://github.com/SebastianoF/bruker2nifti/wiki/Code-Testing-and-Continuous-Integration-with-Nosetest)
+
++ [Local testing and coverage with pytest and coverage](https://github.com/SebastianoF/bruker2nifti/wiki/Local-testing-and-coverage-with-pytest-and-coverage)
+
 + [Examples](https://github.com/SebastianoF/bruker2nifti/wiki/Examples)
 
     - [Example in a python session](https://github.com/SebastianoF/bruker2nifti/wiki/Example:-use-bruker2nifti-in-a-python-(Ipython)-session).
