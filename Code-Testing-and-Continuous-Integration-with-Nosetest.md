@@ -1,5 +1,5 @@
-+ Unit testing with [nosetest](http://pythontesting.net/framework/nose/nose-introduction/). 
-Type `nosetests` in a terminal at the cloned repository.
++ Unit testing with [pytest](https://docs.pytest.org/en/latest/). 
+Type `pytest` in a terminal at the cloned repository.
 + Tests are based on the open dataset in the folder 
 [test_data](https://github.com/SebastianoF/bruker2nifti/tree/master/test_data).
 + [Bruker2nifti_qa](https://gitlab.com/naveau/bruker2nifti_qa/tree/master) provides more Bruker raw data for further experiments (thanks to Mikaël Naveau).
