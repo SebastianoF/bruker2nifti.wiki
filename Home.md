@@ -5,7 +5,7 @@ Welcome to bruker2nifti wiki pages!
 
 + [Installing stable and development version](https://github.com/SebastianoF/bruker2nifti/wiki/Installing-stable-version-and-development-version)
 
-+ [Testing and Continuous integration with Nosetests and Travis CI](https://github.com/SebastianoF/bruker2nifti/wiki/Code-Testing-and-Continuous-Integration-with-Nosetest)
++ [Testing and Continuous integration with Circle CI and pytest](https://github.com/SebastianoF/bruker2nifti/wiki/Code-Testing-and-Continuous-Integration-with-Pytest)
 
 + [Local testing and coverage with pytest and coveragerc](https://github.com/SebastianoF/bruker2nifti/wiki/Local-testing-and-coverage-with-pytest-and-coveragerc)
 
