@@ -13,7 +13,6 @@ pip install coverage-badge
 Followed by:
 ```
 pytest --cov --cov-report html
-coverage html  # optional to create the coverage report
 xdg-open htmlcov/index.html  # optional to open the coverage report - simply `open` on mac
 coverage-badge -f -o coverage.svg  # optional to update the coverage badge
 ```
