@@ -1,4 +1,4 @@
-Memorandum. If you want to have access to make releases (and if you have already contributed to this repo significantly) please drop me an email.
+Memorandum. If you want to have access to make releases via PYPI (and if you have already contributed to this repo significantly), please drop me an email.
 
 0. check everything works, and that all is ready to be released
 1. update version number under `__init__.py`
